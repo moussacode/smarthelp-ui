@@ -1,3 +1,13 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import { SupportTicket } from './pages/support-ticket/support-ticket';
+
+
+export const routes: Routes = [
+
+{
+ path:'',
+ component:SupportTicket
+}
+
+];
